@@ -1,0 +1,82 @@
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background-color: #111;
+    color: white;
+}
+
+header {
+    background-color: #1c1c1c;
+    text-align: center;
+    padding: 30px;
+    border-bottom: 3px solid red;
+}
+
+header h1 {
+    margin: 0;
+    font-size: 42px;
+    color: red;
+}
+
+header p {
+    color: #ccc;
+}
+
+.container {
+    display: flex;
+    min-height: 70vh;
+}
+
+.left-menu,
+.right-menu {
+    width: 20%;
+    background-color: #1b1b1b;
+    padding: 20px;
+}
+
+.left-menu h2,
+.right-menu h2 {
+    color: red;
+}
+
+.left-menu ul,
+.right-menu ul {
+    list-style: none;
+    padding: 0;
+}
+
+.left-menu li,
+.right-menu li {
+    margin-bottom: 15px;
+}
+
+.left-menu a {
+    text-decoration: none;
+    color: white;
+}
+
+.left-menu a:hover {
+    color: red;
+}
+
+.content {
+    width: 60%;
+    padding: 30px;
+}
+
+.content h2 {
+    color: red;
+}
+
+.car-image {
+    width: 100%;
+    border-radius: 10px;
+    margin-top: 20px;
+}
+
+footer {
+    background-color: #1c1c1c;
+    text-align: center;
+    padding: 20px;
+    border-top: 3px solid red;
+}
